@@ -218,6 +218,26 @@ Currently, I am deepening my engineering foundation across **applied AI, real-ti
 </div>
 
 <br />
+
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/prithviraj-shahapure/prithviraj-shahapure/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/prithviraj-shahapure/prithviraj-shahapure/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub contribution grid snake animation"
+      src="https://raw.githubusercontent.com/prithviraj-shahapure/prithviraj-shahapure/output/github-contribution-grid-snake-dark.svg"
+      width="100%"
+    />
+  </picture>
+</div>
+
+<br />
 <img src="assets/divider.svg" alt="" width="100%" />
 <br />
 
