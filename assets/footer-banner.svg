@@ -1,0 +1,57 @@
+<svg width="1200" height="130" viewBox="0 0 1200 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prithviraj Shahapure Portfolio Footer">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.05"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="1198" height="128" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="130" fill="url(#footerBg)"/>
+
+    <!-- Subtle Animated Waves -->
+    <path d="M0 78 Q 300 48, 600 78 T 1200 78 L 1200 130 L 0 130 Z" fill="url(#waveGrad2)">
+      <animate attributeName="d"
+        values="M0 78 Q 300 48, 600 78 T 1200 78 L 1200 130 L 0 130 Z;
+                M0 74 Q 300 96, 600 74 T 1200 74 L 1200 130 L 0 130 Z;
+                M0 78 Q 300 48, 600 78 T 1200 78 L 1200 130 L 0 130 Z"
+        dur="9s" repeatCount="indefinite"/>
+    </path>
+
+    <path d="M0 90 Q 300 108, 600 88 T 1200 90" stroke="url(#waveGrad1)" stroke-width="1.5" fill="none">
+      <animate attributeName="d"
+        values="M0 90 Q 300 108, 600 88 T 1200 90;
+                M0 88 Q 300 68, 600 92 T 1200 88;
+                M0 90 Q 300 108, 600 88 T 1200 90"
+        dur="7s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Footer Text -->
+    <text x="600" y="50" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" letter-spacing="0.4">
+      Prithviraj Shahapure
+    </text>
+    <text x="600" y="73" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="400">
+      From concept to working prototype  ·  AI/ML, Computer Vision &amp; Full-Stack Systems
+    </text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="128.5" rx="14" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
